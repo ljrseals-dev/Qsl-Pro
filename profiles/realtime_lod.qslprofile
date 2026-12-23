@@ -1,0 +1,4 @@
+# Short fades, textures and mesh left alone
+normal_iterations=0
+min_seconds=0.1
+max_seconds=0.35

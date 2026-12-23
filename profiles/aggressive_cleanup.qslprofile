@@ -1,0 +1,7 @@
+# For noisy AI-generated meshes
+highlights=-50
+shadows=50
+clarity=-10
+normal_iterations=8
+vertex_iterations=20
+sigma_range=0.45
